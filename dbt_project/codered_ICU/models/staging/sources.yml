@@ -1,0 +1,30 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: healthcare_analytics
+    schema: bronze
+    description: "Raw healthcare data in Bronze layer"
+    
+    tables:
+      - name: patients_clean
+        description: "Patient demographics"
+        columns:
+          - name: id
+            tests:
+              - not_null
+              - unique
+      
+      - name: encounters_clean
+        description: "Hospital encounters"
+        columns:
+          - name: id
+            tests:
+              - not_null
+              - unique
+          - name: patient
+            tests:
+              - not_null
+      
+      - name: conditions_clean
+        description: "Patient conditions"

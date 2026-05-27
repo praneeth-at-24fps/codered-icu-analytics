@@ -1,0 +1,188 @@
+﻿Loading datasets...
+
+====================================================================================================
+≡ƒÅÑ ICU HEALTHCARE ANALYTICS - DETAILED INSIGHTS
+====================================================================================================
+
+≡ƒôè KEY METRICS SUMMARY
+----------------------------------------------------------------------------------------------------
+Total Patients: 330
+Total Conditions: 10,959
+Total Encounters: 16,448
+Average Conditions per Patient: 33.21
+Average Encounters per Patient: 49.84
+
+
+≡ƒæÑ PATIENT DEMOGRAPHICS
+----------------------------------------------------------------------------------------------------
+
+≡ƒÜ╗ Gender Distribution:
+  M: 177 (53.6%)
+  F: 153 (46.4%)
+
+≡ƒîì Race Distribution:
+  white: 262 (79.4%)
+  asian: 31 (9.4%)
+  black: 26 (7.9%)
+  hawaiian: 8 (2.4%)
+  other: 3 (0.9%)
+
+≡ƒîÄ Ethnicity Distribution:
+  nonhispanic: 296 (14800.0%)
+  hispanic: 34 (1700.0%)
+
+≡ƒÆì Marital Status:
+  M: 125 (58.1%)
+  S: 50 (23.3%)
+  D: 33 (15.3%)
+  W: 7 (3.3%)
+
+≡ƒôì Top 10 Counties:
+  1. Middlesex County: 63 (19.1%)
+  2. Suffolk County: 49 (14.8%)
+  3. Worcester County: 36 (10.9%)
+  4. Norfolk County: 34 (10.3%)
+  5. Plymouth County: 32 (9.7%)
+  6. Essex County: 32 (9.7%)
+  7. Bristol County: 26 (7.9%)
+  8. Barnstable County: 20 (6.1%)
+  9. Hampden County: 17 (5.2%)
+  10. Hampshire County: 10 (3.0%)
+
+
+≡ƒÆ░ FINANCIAL ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+≡ƒÆ╡ Healthcare Expenses:
+  Total Expenses: $59,247,268.23
+  Average per Patient: $179,537.18
+  Median per Patient: $93,888.21
+  Min Expense: $200.00
+  Max Expense: $1,083,457.46
+
+≡ƒÅÑ Healthcare Coverage:
+  Total Coverage: $109,615,125.33
+  Average per Patient: $332,167.05
+  Median per Patient: $135,153.71
+
+≡ƒÆ╝ Patient Income:
+  Average Income: $118,813.44
+  Median Income: $76,008.50
+  Min Income: $159.00
+  Max Income: $965,664.00
+
+≡ƒÆ│ Encounter Costs:
+  Total Claims: $56,365,585.27
+  Average per Encounter: $3,426.90
+  Median per Encounter: $966.75
+  Max Single Claim: $174,728.29
+
+≡ƒÅª Payer Coverage:
+  Total Coverage: $41,149,767.86
+  Average per Encounter: $2,501.81
+  Total Out-of-Pocket: $15,215,817.41
+  Average Out-of-Pocket: $925.09
+
+
+≡ƒÅÑ CONDITION ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+≡ƒö¥ Top 20 Most Common Conditions:
+   1. Medication review due (situation)                            2,150 (19.62%)
+   2. Stress (finding)                                               819 ( 7.47%)
+   3. Gingivitis (disorder)                                          803 ( 7.33%)
+   4. Full-time employment (finding)                                 766 ( 6.99%)
+   5. Part-time employment (finding)                                 457 ( 4.17%)
+   6. Viral sinusitis (disorder)                                     353 ( 3.22%)
+   7. Limited social contact (finding)                               307 ( 2.80%)
+   8. Not in labor force (finding)                                   277 ( 2.53%)
+   9. Social isolation (finding)                                     271 ( 2.47%)
+  10. Gingival disease (disorder)                                    233 ( 2.13%)
+  11. Acute viral pharyngitis (disorder)                             207 ( 1.89%)
+  12. Primary dental caries (disorder)                               192 ( 1.75%)
+  13. Acute bronchitis (disorder)                                    183 ( 1.67%)
+  14. Victim of intimate partner abuse (finding)                     178 ( 1.62%)
+  15. Received higher education (finding)                            163 ( 1.49%)
+  16. Reports of violence in the environment (finding)               160 ( 1.46%)
+  17. Body mass index 30+ - obesity (finding)                        157 ( 1.43%)
+  18. Normal pregnancy (finding)                                     134 ( 1.22%)
+  19. Prediabetes (finding)                                          131 ( 1.20%)
+  20. Anemia (disorder)                                              123 ( 1.12%)
+
+
+≡ƒÅÑ ENCOUNTER ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+≡ƒôï Encounter Types:
+  ambulatory            8,335 (50.67%)
+  wellness              4,044 (24.59%)
+  outpatient            2,206 (13.41%)
+  urgentcare              722 ( 4.39%)
+  emergency               528 ( 3.21%)
+  inpatient               395 ( 2.40%)
+  home                    121 ( 0.74%)
+  snf                      43 ( 0.26%)
+  hospice                  36 ( 0.22%)
+  virtual                  18 ( 0.11%)
+
+≡ƒö¥ Top 15 Encounter Descriptions:
+   1. Encounter for problem (procedure)                            3,181 (19.34%)
+   2. General examination of patient (procedure)                   2,836 (17.24%)
+   3. Encounter for check up (procedure)                           2,742 (16.67%)
+   4. Well child visit (procedure)                                 1,181 ( 7.18%)
+   5. Encounter for symptom (procedure)                            1,123 ( 6.83%)
+   6. Prenatal visit (regime/therapy)                                772 ( 4.69%)
+   7. Urgent care clinic (environment)                               716 ( 4.35%)
+   8. Outpatient procedure (procedure)                               649 ( 3.95%)
+   9. Patient encounter procedure (procedure)                        571 ( 3.47%)
+  10. Emergency room admission (procedure)                           389 ( 2.37%)
+  11. Follow-up encounter (procedure)                                387 ( 2.35%)
+  12. Administration of vaccine to produce active immunity (proced   383 ( 2.33%)
+  13. Consultation for treatment (procedure)                         327 ( 1.99%)
+  14. Ophthalmic examination and evaluation (procedure)              188 ( 1.14%)
+  15. Prenatal initial visit (regime/therapy)                        135 ( 0.82%)
+
+≡ƒöì Top 10 Reasons for Encounters:
+   1. Chronic kidney disease stage 4 (disorder)                    1,758 (17.57%)
+   2. Normal pregnancy (finding)                                     941 ( 9.41%)
+   3. Patient referral for dental care (procedure)                   869 ( 8.69%)
+   4. Contraception care (regime/therapy)                            827 ( 8.27%)
+   5. Gingivitis (disorder)                                          790 ( 7.90%)
+   6. Allergic disposition (finding)                                 748 ( 7.48%)
+   7. Viral sinusitis (disorder)                                     354 ( 3.54%)
+   8. Dependent drug abuse (disorder)                                340 ( 3.40%)
+   9. Malignant neoplasm of breast (disorder)                        225 ( 2.25%)
+  10. Hyperlipidemia (disorder)                                      213 ( 2.13%)
+
+
+Γ£à DATA QUALITY ASSESSMENT
+----------------------------------------------------------------------------------------------------
+
+≡ƒôè Patients Dataset:
+  Total Records: 330
+  Duplicate IDs: 0
+  Missing Values: 1,389
+  Completeness: 80.87%
+
+≡ƒôè Conditions Dataset:
+  Total Records: 10,959
+  Missing Values: 2,901
+  Completeness: 94.71%
+
+≡ƒôè Encounters Dataset:
+  Total Records: 16,448
+  Duplicate IDs: 0
+  Missing Values: 12,886
+  Completeness: 94.78%
+
+
+ΓÜ░∩╕Å MORTALITY ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+≡ƒôè Mortality Statistics:
+  Deceased Patients: 30 (9.09%)
+  Living Patients: 300 (90.91%)
+
+====================================================================================================
+Γ£à ANALYSIS COMPLETE
+====================================================================================================

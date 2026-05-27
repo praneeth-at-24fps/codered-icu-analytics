@@ -1,0 +1,132 @@
+====================================================================================================
+ICU HEALTHCARE ANALYTICS - COMPREHENSIVE DATA ANALYSIS
+====================================================================================================
+
+====================================================================================================
+1. PATIENTS DATA ANALYSIS
+====================================================================================================
+
+📊 Dataset Shape: 330 rows × 22 columns
+
+📋 Column Names:
+  1. id (object)
+  2. birthdate (object)
+  3. deathdate (object)
+  4. ssn (object)
+  5. drivers (object)
+  6. passport (object)
+  7. prefix (object)
+  8. middle (object)
+  9. suffix (float64)
+  10. maiden (object)
+  11. marital (object)
+  12. race (object)
+  13. ethnicity (object)
+  14. gender (object)
+  15. birthplace (object)
+  16. county (object)
+  17. fips (float64)
+  18. lat (float64)
+  19. lon (float64)
+  20. healthcare_expenses (float64)
+  21. healthcare_coverage (float64)
+  22. income (int64)
+
+🔍 Sample Data (First 3 Rows):
+                                     id   birthdate deathdate          ssn    drivers    passport prefix    middle  suffix maiden marital   race    ethnicity gender                        birthplace            county     fips        lat        lon  healthcare_expenses  healthcare_coverage  income
+0  35cf7b82-8997-8022-e651-e3d3a14f34e9  2024-05-15       NaN  999-58-8707        NaN         NaN    NaN    Ida350     NaN    NaN     NaN  white  nonhispanic      F  North Andover  Massachusetts  US  Middlesex County  25017.0  42.609705 -71.310413              5465.63                 0.00   58469
+1  3b13db8b-a66d-a8a1-a00e-517332d38748  1983-07-30       NaN  999-60-2241  S99937561  X75948537X    Mr.   Phil587     NaN    NaN       M  white  nonhispanic      M     Fall River  Massachusetts  US    Bristol County      NaN  41.781531 -71.188736            100004.01            621310.04   28903
+2  ca921b6a-0277-432d-f971-bc6f39a95ff1  2001-02-01       NaN  999-32-2072  S99927824  X78412242X    Mr.  Lenny728     NaN    NaN     NaN  white  nonhispanic      M         Woburn  Massachusetts  US    Bristol County  25005.0  41.631602 -71.057592             68882.13              9722.21   33330
+
+❌ Missing Values:
+           Missing Count  Percentage
+deathdate            300       90.91
+drivers               67       20.30
+passport              87       26.36
+prefix                78       23.64
+middle                68       20.61
+suffix               330      100.00
+maiden               250       75.76
+marital              115       34.85
+fips                  94       28.48
+
+📈 Numerical Statistics:
+       suffix          fips         lat         lon  healthcare_expenses  healthcare_coverage         income
+count     0.0    236.000000  330.000000  330.000000         3.300000e+02         3.300000e+02     330.000000
+mean      NaN  25017.322034   42.246668  -71.288365         1.795372e+05         3.321670e+05  118813.439394
+std       NaN      7.832156    0.285613    0.629128         2.248383e+05         4.949594e+05  174251.823287
+min       NaN  25001.000000   41.439312  -73.280995         2.000000e+02         0.000000e+00     159.000000
+25%       NaN  25012.000000   42.108393  -71.416405         2.041722e+04         1.542045e+04   33017.250000
+50%       NaN  25017.000000   42.304743  -71.106959         9.388821e+04         1.351537e+05   76008.500000
+75%       NaN  25025.000000   42.422668  -70.972585         2.384201e+05         4.629379e+05  125725.500000
+max       NaN  25027.000000   42.885322  -70.021674         1.083457e+06         3.702059e+06  965664.000000
+
+====================================================================================================
+2. CONDITIONS DATA ANALYSIS
+====================================================================================================
+
+📊 Dataset Shape: 10,959 rows × 5 columns
+
+📋 Column Names:
+  1. start (object)
+  2. stop (object)
+  3. system (object)
+  4. code (int64)
+  5. description (object)
+
+🔍 Sample Data (First 3 Rows):
+        start        stop                  system       code                        description
+0  2024-05-15  2024-05-15  http://snomed.info/sct  314529007  Medication review due (situation)
+1  2024-06-19  2024-06-19  http://snomed.info/sct  314529007  Medication review due (situation)
+2  2024-08-21  2025-01-22  http://snomed.info/sct  314529007  Medication review due (situation)
+
+❌ Missing Values:
+      Missing Count  Percentage
+stop           2901       26.47
+
+====================================================================================================
+3. ENCOUNTERS DATA ANALYSIS
+====================================================================================================
+
+📊 Dataset Shape: 16,448 rows × 15 columns
+
+📋 Column Names:
+  1. id (object)
+  2. start (object)
+  3. stop (object)
+  4. patient (object)
+  5. organization (object)
+  6. provider (object)
+  7. payer (object)
+  8. encounterclass (object)
+  9. code (int64)
+  10. description (object)
+  11. base_encounter_cost (float64)
+  12. total_claim_cost (float64)
+  13. payer_coverage (float64)
+  14. reasoncode (float64)
+  15. reasondescription (object)
+
+🔍 Sample Data (First 3 Rows):
+                                     id                      start                       stop                               patient                          organization                              provider                                 payer encounterclass       code                   description  base_encounter_cost  total_claim_cost  payer_coverage  reasoncode reasondescription
+0  35cf7b82-8997-8022-f55c-f051059a8157  2024-05-15 08:20:23+00:00  2024-05-15 08:35:23+00:00  35cf7b82-8997-8022-e651-e3d3a14f34e9  ee6705d5-db4a-3120-bbe1-1e72972a841f  9ab681ef-84b7-34e6-818b-0a2a4e315f0d  0133f751-9229-3cfd-815f-b6d4979bdd6a       wellness  410620009  Well child visit (procedure)                136.8            563.08             0.0         NaN               NaN
+1  35cf7b82-8997-8022-1cab-5a15efc47a67  2024-06-19 08:20:23+00:00  2024-06-19 08:35:23+00:00  35cf7b82-8997-8022-e651-e3d3a14f34e9  ee6705d5-db4a-3120-bbe1-1e72972a841f  9ab681ef-84b7-34e6-818b-0a2a4e315f0d  0133f751-9229-3cfd-815f-b6d4979bdd6a       wellness  410620009  Well child visit (procedure)                136.8            670.60             0.0         NaN               NaN
+2  35cf7b82-8997-8022-bcde-2de328fd9da3  2024-08-21 08:20:23+00:00  2024-08-21 08:35:23+00:00  35cf7b82-8997-8022-e651-e3d3a14f34e9  ee6705d5-db4a-3120-bbe1-1e72972a841f  9ab681ef-84b7-34e6-818b-0a2a4e315f0d  0133f751-9229-3cfd-815f-b6d4979bdd6a       wellness  410620009  Well child visit (procedure)                136.8            816.80             0.0         NaN               NaN
+
+❌ Missing Values:
+                   Missing Count  Percentage
+reasoncode                  6443       39.17
+reasondescription           6443       39.17
+
+====================================================================================================
+4. CROSS-DATASET INSIGHTS & KEY METRICS
+====================================================================================================
+
+📊 OVERALL STATISTICS:
+  • Total Unique Patients: 330
+  • Total Conditions Recorded: 10,959
+  • Total Healthcare Encounters: 16,448
+
+====================================================================================================
+ANALYSIS COMPLETE
+====================================================================================================
